@@ -2,8 +2,8 @@
   "generated_from": [
     {
       "file": "status.json",
-      "bytes": 2497,
-      "sha256": "cd51a1cae267586167d306b0491648980e23aecb7d3060ce205deac1e1092843"
+      "bytes": 2502,
+      "sha256": "530f785c4cf5d9b8457c3fd269a12be2cb0c639215b51406ddb88d549fc786d5"
     },
     {
       "file": "protocol.json",
@@ -12,8 +12,8 @@
     },
     {
       "file": "history.json",
-      "bytes": 43085,
-      "sha256": "b01181dabebf85b06c1c8c58b8cfd6a5f28c6fbb2224a3ff9625ebeafd45e417"
+      "bytes": 45616,
+      "sha256": "6ad0c77cb86d2e06215363b1cb4dda96acfbea1c39eb84cb87061957b21daccc"
     }
   ]
 }
